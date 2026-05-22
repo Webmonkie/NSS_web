@@ -27,3 +27,107 @@ body {
   box-shadow: 0 0 20px rgba(255, 0, 85, 0.6), inset 0 0 10px rgba(255, 0, 85, 0.2);
   border-color: var(--color-neon-pink);
 }
+
+/* Experience Strip */
+.experience-strip {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 56px 24px 64px;
+  text-align: center;
+}
+
+.experience-line {
+  max-width: 900px;
+  margin: 0 auto 44px;
+  font-size: 11px;
+  line-height: 1.7;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(190, 198, 220, 0.62);
+}
+
+.logo-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  align-items: center;
+  justify-items: center;
+  gap: 28px;
+}
+
+.logo-cell {
+  width: 132px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-img {
+  display: block;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  opacity: 0.62;
+  filter: grayscale(100%);
+}
+
+/* Manual optical balancing */
+.logo-ea {
+  width: 58px;
+}
+
+.logo-activision {
+  width: 110px;
+}
+
+.logo-codemasters {
+  width: 90px;
+}
+
+.logo-nhs {
+  width: 66px;
+}
+
+.logo-levis {
+  width: 66px;
+}
+
+.logo-amd {
+  width: 76px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .logo-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 32px;
+  }
+
+  .logo-cell {
+    width: 120px;
+    height: 58px;
+  }
+}
+
+@media (max-width: 520px) {
+  .experience-strip {
+    padding: 44px 20px 52px;
+  }
+
+  .experience-line {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    margin-bottom: 32px;
+  }
+
+  .logo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 24px;
+  }
+
+  .logo-cell {
+    width: 112px;
+    height: 54px;
+  }
+}

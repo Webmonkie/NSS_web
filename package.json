@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit",
-    "test:catalogue": "tsx --test scripts/catalogue.test.ts"
+    "test:catalogue": "tsx --test scripts/catalogue.test.ts",
+    "verify:feed": "tsx scripts/verify-project-feed.ts"
   },
   "dependencies": {
     "@google/genai": "^1.29.0",

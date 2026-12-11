@@ -5,7 +5,7 @@ import { readCatalogue } from './catalogue';
 import { buildProjectFeed } from './project-feed';
 import type { Project } from '../catalogue/schema';
 
-const studioOrigin = 'https://neonshaman.studio';
+const studioOrigin = 'https://neonshamanstudio.com';
 
 test('catalogue records and local media validate', () => {
   assert.doesNotThrow(readCatalogue);

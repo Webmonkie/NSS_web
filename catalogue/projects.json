@@ -1,0 +1,798 @@
+[
+  {
+    "id": "snakebreaker",
+    "slug": "snakebreaker",
+    "title": "Snakebreaker",
+    "summary": "An arcade roguelite that explores how modular upgrades, waves and bosses can extend the classic snake loop.",
+    "approach": "The design explores Frequencies, Overload effects, procedural audio, alternate modes and controls for touchscreens.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Arcade",
+      "Roguelike",
+      "Procedural audio"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": true,
+    "displayOrder": 1,
+    "showInPortfolio": true
+  },
+  {
+    "id": "arcanum-81",
+    "slug": "arcanum-81",
+    "title": "Arcanum 81",
+    "summary": "An occult tactical strategy game exploring turn-based magical combat on a grid.",
+    "experiment": "Explore how wizard characters, spell systems and tarot-inspired mechanics can shape procedural encounters.",
+    "approach": "The design explores animated sprites, tactical maps, floating island environments and a dedicated combat interface.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Turn-based tactics",
+      "Procedural scenarios"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 2,
+    "showInPortfolio": false
+  },
+  {
+    "id": "little-computer",
+    "slug": "little-computer",
+    "title": "Little Computer",
+    "summary": "A domestic simulation research project about autonomous digital characters, inspired by Little Computer People.",
+    "experiment": "Explore how characters with different personalities, needs and emotional states make decisions in a simulated home.",
+    "approach": "The research scope includes deterministic simulation, interchangeable AI providers, local language models, browser inference, model caching and offline operation.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "Simulation",
+      "AI",
+      "Pixel art"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 3,
+    "showInPortfolio": true,
+    "statusNote": "The project is at the research stage."
+  },
+  {
+    "id": "citybreaker",
+    "slug": "citybreaker",
+    "title": "Citybreaker",
+    "summary": "An arcade destruction experiment that brings Breakout-style play into a voxel city.",
+    "experiment": "Explore how urban layouts and audiovisual feedback shape the feel of arcade destruction.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Arcade",
+      "Voxel environments"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 4,
+    "showInPortfolio": true
+  },
+  {
+    "id": "project-fusion",
+    "slug": "project-fusion",
+    "title": "Project Fusion",
+    "summary": "A driving and procedural world-building project exploring vehicle handling and the experience of moving through generated environments.",
+    "approach": "Research includes arcade-realistic handling, drifting, alternate camera perspectives and audiovisual feedback.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Driving",
+      "Procedural environments"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": true,
+    "displayOrder": 5,
+    "showInPortfolio": true
+  },
+  {
+    "id": "lost-media",
+    "slug": "lost-media",
+    "title": "Lost Media",
+    "summary": "An atmospheric first-person game and rendering study set in procedural liminal environments.",
+    "overview": "Lost Media FPS combines procedural liminal exploration with first-person combat. The rendering work explores how lighting, materials, reflections and framing affect the tension of the spaces.",
+    "approach": "Floor generation and combat run as separate systems. Weapon viewmodels are developed independently of collision, combat statistics and floor generation.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "First-person",
+      "Procedural environments",
+      "Rendering"
+    ],
+    "developmentStatus": "In Development",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 6,
+    "showInPortfolio": false,
+    "technologies": [
+      "React",
+      "Three.js",
+      "React Three Fiber",
+      "Vite"
+    ]
+  },
+  {
+    "id": "project-1-up",
+    "slug": "project-1-up",
+    "title": "Project 1-Up",
+    "summary": "Independent game and interactive experience catalogued in The Lab.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Game",
+      "Interactive"
+    ],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 7,
+    "showInPortfolio": true,
+    "editorialNote": "Only a generic portfolio description and default artwork are available."
+  },
+  {
+    "id": "project-harmonic",
+    "slug": "project-harmonic",
+    "title": "Project Harmonic",
+    "summary": "A procedural audio experiment exploring how game events can shape sound and musical frequencies in real time.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Procedural audio",
+      "Game audio"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 8,
+    "showInPortfolio": true
+  },
+  {
+    "id": "project-phosphor",
+    "slug": "project-phosphor",
+    "title": "Project Phosphor",
+    "summary": "Independent creative technology tool catalogued in The Lab.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Interactive",
+      "Development"
+    ],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 9,
+    "showInPortfolio": true,
+    "editorialNote": "The portfolio contains an inventory entry with generic copy and default artwork. Project-specific evidence is pending."
+  },
+  {
+    "id": "pixel-forge",
+    "slug": "pixel-forge",
+    "title": "Pixel Forge",
+    "summary": "Independent creative technology tool catalogued in The Lab.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Web",
+      "Development"
+    ],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 10,
+    "showInPortfolio": true,
+    "editorialNote": "The portfolio contains an inventory entry with generic copy and default artwork. Project-specific evidence is pending."
+  },
+  {
+    "id": "prism",
+    "slug": "prism",
+    "title": "PRISM",
+    "summary": "Independent creative technology tool catalogued in The Lab.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Interactive",
+      "Development"
+    ],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 11,
+    "showInPortfolio": true,
+    "editorialNote": "The portfolio contains an inventory entry with generic copy and default artwork. Project-specific evidence is pending."
+  },
+  {
+    "id": "portfolio-studio",
+    "slug": "portfolio-studio",
+    "title": "Portfolio Studio",
+    "summary": "Local-only authoring workspace and content projection system built to edit, validate and preview this portfolio repository.",
+    "overview": "Portfolio Studio is the bespoke local authoring tool powering this website. It separates private editorial notes, draft records and backup snapshots from the compiled public projection while keeping all portfolio content in a single versioned repository.",
+    "experiment": "Build a lightweight, repository-backed editorial workspace tailored to multidisciplinary case studies and Lab archives without introducing an external CMS or runtime database.",
+    "approach": "A Vite development plugin serves a loopback-only local editor against a single JSON repository, validating schema rules, media provenance and rich text allowlists before generating the static public bundle.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Authoring",
+      "Content design",
+      "Local tools"
+    ],
+    "developmentStatus": "In Development",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": true,
+    "displayOrder": 12,
+    "showInPortfolio": true,
+    "technologies": [
+      "Vite"
+    ]
+  },
+  {
+    "id": "am-i-ok",
+    "slug": "am-i-ok",
+    "title": "AM I OK?",
+    "summary": "A local-first journal and daily check-in app with optional AI-assisted reflections.",
+    "overview": "AM I OK? is a progressive web app for personal reflection. Journal entries live in the browser, and local journaling remains available without the optional Gemini service.",
+    "experiment": "Explore a reflective journaling workflow centred on offline access and personal data ownership.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "Journaling",
+      "Offline-first"
+    ],
+    "developmentStatus": "Prototype",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": true,
+    "displayOrder": 13,
+    "showInPortfolio": true,
+    "technologies": [
+      "Progressive Web App",
+      "Gemini API"
+    ],
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/am-i-ok-app-icon.png",
+      "alt": "AM I OK? app icon",
+      "caption": "App icon"
+    }
+  },
+  {
+    "id": "astrologist",
+    "slug": "astrologist",
+    "title": "Astrologist",
+    "summary": "Independent AI and digital product exploration catalogued in The Lab.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "App",
+      "AI"
+    ],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 14,
+    "showInPortfolio": true,
+    "editorialNote": "The portfolio contains an inventory entry with generic copy and default artwork. Project-specific evidence is pending."
+  },
+  {
+    "id": "forge-and-radar",
+    "slug": "forge-and-radar",
+    "title": "FORGE & RADAR",
+    "summary": "Independent AI and digital product exploration catalogued in The Lab.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "App",
+      "AI"
+    ],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 15,
+    "showInPortfolio": true,
+    "editorialNote": "The portfolio contains an inventory entry with generic copy and default artwork. Project-specific evidence is pending."
+  },
+  {
+    "id": "poker-battle",
+    "slug": "poker-battle",
+    "title": "Poker Battle",
+    "summary": "An experimental tactical card game exploring how poker hands can resolve combat encounters.",
+    "experiment": "Explore how hand combinations, arena presentation and reactive effects can communicate the outcome of a tactical card exchange.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Card games",
+      "Tactics"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 16,
+    "showInPortfolio": false
+  },
+  {
+    "id": "infinite-trumps",
+    "slug": "infinite-trumps",
+    "title": "Infinite Trumps",
+    "summary": "A comparative card game experiment built around cards generated for a chosen subject.",
+    "experiment": "Explore whether AI-assisted card generation can support comparative play across different subjects.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Card games",
+      "Generative systems"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 17,
+    "showInPortfolio": false
+  },
+  {
+    "id": "star-noir-visual-system",
+    "slug": "star-noir-visual-system",
+    "title": "Star Noir Visual System",
+    "summary": "Music, film and visual identity project combining AI video, electronic music, ritual aesthetics, neon noir and cinematic worldbuilding.",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": true,
+    "displayOrder": 18,
+    "showInPortfolio": false,
+    "cover": {
+      "type": "image",
+      "src": "/images/star.png",
+      "alt": "Star Noir Visual System neon noir music identity"
+    }
+  },
+  {
+    "id": "layer-replay",
+    "slug": "layer-replay",
+    "title": "Layer//Replay",
+    "summary": "A creative production tool exploring how layered PSD artwork can be turned into animated video.",
+    "approach": "The design explores setting layers in motion on a timeline, synchronising them to audio and keeping the workflow usable offline.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Motion design",
+      "Creative tooling"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 19,
+    "showInPortfolio": false
+  },
+  {
+    "id": "pixel-sprite-studio",
+    "slug": "pixel-sprite-studio",
+    "title": "PIXEL — Sprite Studio",
+    "summary": "An image-processing tool exploring pixel-art generation and preparation of game sprites.",
+    "approach": "The workflow explores recovering a pixel grid from source art, reducing colours to a palette and preparing the resulting sprites for use as assets.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Pixel art",
+      "Image processing"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 20,
+    "showInPortfolio": false
+  },
+  {
+    "id": "neon-shaman-studios-and-labs",
+    "slug": "neon-shaman-studios-and-labs",
+    "title": "Neon Shaman Studios & Labs",
+    "summary": "Historical creative technology and experimental product development practice archived within The Lab.",
+    "overview": "Neon Shaman Studios & Labs represents a historical body of independent creative technology, interactive prototypes, tools and game explorations. Its archive is preserved here alongside ongoing independent Lab work.",
+    "category": "Experimental R&D",
+    "tags": [
+      "Direction",
+      "Research",
+      "Prototyping"
+    ],
+    "developmentStatus": "Archived",
+    "publicationStatus": "draft",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 100,
+    "showInPortfolio": false
+  },
+  {
+    "id": "maymagic",
+    "slug": "maymagic",
+    "title": "MayMagic",
+    "summary": "AI fashion, styling and image transformation tool for changing clothing, materials, scenes and visual direction from uploaded photos.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Interactive",
+      "Prototyping"
+    ],
+    "developmentStatus": "Prototype",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 101,
+    "showInPortfolio": true,
+    "cover": {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1550639525-c97d455acf70?w=800&q=80",
+      "alt": "",
+      "caption": "Illustrative cover photography"
+    }
+  },
+  {
+    "id": "cinespark",
+    "slug": "cinespark",
+    "title": "CineSpark",
+    "summary": "Short-form AI video production system for generating rapid cinematic clips, social content and experimental film sequences.",
+    "category": "Creative Technology & Tools",
+    "tags": [
+      "Interactive",
+      "Prototyping"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": true,
+    "displayOrder": 102,
+    "showInPortfolio": true,
+    "cover": {
+      "type": "image",
+      "src": "/images/cine.png",
+      "alt": "CineSpark AI video production system"
+    },
+    "statusNote": "An internal creative production tool."
+  },
+  {
+    "id": "musicmaster",
+    "slug": "musicmaster",
+    "title": "Musicmaster",
+    "summary": "Music video generation system that analyses lyrics, emotion, mood and structure to create beat-synced visual direction.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "App",
+      "Prototyping"
+    ],
+    "developmentStatus": "Prototype",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 103,
+    "showInPortfolio": true,
+    "cover": {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
+      "alt": "",
+      "caption": "Illustrative cover photography"
+    }
+  },
+  {
+    "id": "brandmaster",
+    "slug": "brandmaster",
+    "title": "Brandmaster",
+    "summary": "Website and brand analysis tool that reviews design, UX, structure, messaging, SEO and visual quality.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "App",
+      "Prototyping"
+    ],
+    "developmentStatus": "Prototype",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 104,
+    "showInPortfolio": true,
+    "cover": {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+      "alt": "",
+      "caption": "Illustrative cover photography"
+    }
+  },
+  {
+    "id": "hoi-an-companion",
+    "slug": "hoi-an-companion",
+    "title": "Hoi An Companion",
+    "summary": "Mobile-first local guide and companion app for Hoi An, combining curated places, maps, practical advice, culture, food, nightlife and traveller-friendly recommendations.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "App",
+      "Prototyping"
+    ],
+    "developmentStatus": "Concept",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 105,
+    "showInPortfolio": true,
+    "cover": {
+      "type": "image",
+      "src": "/images/hoi-an.png",
+      "alt": "Hoi An Companion mobile guide app concept"
+    }
+  },
+  {
+    "id": "hoi-an-flood",
+    "slug": "hoi-an-flood",
+    "title": "Hoi An Flood",
+    "summary": "An interactive mapping experiment focused on flooding in Hoi An.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "Mapping",
+      "Hoi An"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 106,
+    "showInPortfolio": true
+  },
+  {
+    "id": "liminal-lost-media-library",
+    "slug": "liminal-lost-media-library",
+    "title": "Liminal Lost Media Library",
+    "summary": "Experimental archive of strange cultural fragments, lost broadcasts, fake media histories, analogue horror, liminal video and uncanny digital artefacts.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Interactive",
+      "Research"
+    ],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": true,
+    "displayOrder": 107,
+    "showInPortfolio": true,
+    "cover": {
+      "type": "image",
+      "src": "/images/lim.png",
+      "alt": "Liminal Lost Media Library analogue horror archive concept"
+    }
+  },
+  {
+    "id": "vietnam-driving-simulator",
+    "slug": "vietnam-driving-simulator",
+    "title": "Vietnam Driving Simulator",
+    "summary": "Stylised driving and traffic simulator exploring the chaos, rhythm and humour of Vietnamese roads, scooters, crossings, signage, weather and street life.",
+    "category": "Games & Interactive Experiences",
+    "tags": [],
+    "developmentStatus": "Prototype",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": true,
+    "displayOrder": 108,
+    "showInPortfolio": false,
+    "cover": {
+      "type": "image",
+      "src": "/images/drive.png",
+      "alt": "Vietnam Driving Simulator prototype"
+    }
+  },
+  {
+    "id": "doors",
+    "slug": "doors",
+    "title": "Doors / Infinite Timelines",
+    "summary": "First-person interactive world of endless white doors, each opening into a different alternate version of Earth, culture, memory or horror.",
+    "category": "Games & Interactive Experiences",
+    "tags": [],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 109,
+    "showInPortfolio": false,
+    "cover": {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1505069190533-da1c9af13346?w=800&q=80",
+      "alt": "",
+      "caption": "Illustrative cover photography"
+    }
+  },
+  {
+    "id": "chaos-roguelike",
+    "slug": "chaos-roguelike",
+    "title": "Chaos Roguelike",
+    "summary": "Retro-inspired tactical magic game built around spellbooks, creature summoning, arena progression and roguelike escalation.",
+    "category": "Games & Interactive Experiences",
+    "tags": [],
+    "developmentStatus": "Prototype",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 110,
+    "showInPortfolio": false,
+    "cover": {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80",
+      "alt": "",
+      "caption": "Illustrative cover photography"
+    }
+  },
+  {
+    "id": "banh-mi-master",
+    "slug": "banh-mi-master",
+    "title": "Bánh Mì Master",
+    "summary": "Fast, colourful food-cart game where players serve customers, upgrade ingredients and manage the chaos of a Vietnamese street-food rush.",
+    "category": "Games & Interactive Experiences",
+    "tags": [
+      "Game",
+      "Interactive"
+    ],
+    "developmentStatus": "Concept",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 111,
+    "showInPortfolio": true,
+    "cover": {
+      "type": "image",
+      "src": "/images/bahn.png",
+      "alt": "Banh Mi Master Vietnamese street-food cart game"
+    }
+  },
+  {
+    "id": "retro-game-lab",
+    "slug": "retro-game-lab",
+    "title": "Retro Game Lab",
+    "summary": "C64 and ZX Spectrum-inspired game reinventions, arcade mechanics, physics prototypes and modernised nostalgic systems.",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 112,
+    "showInPortfolio": false,
+    "cover": {
+      "type": "image",
+      "src": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80",
+      "alt": "",
+      "caption": "Illustrative cover photography"
+    }
+  },
+  {
+    "id": "accident-alert",
+    "slug": "accident-alert",
+    "title": "Accident Alert",
+    "summary": "",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false,
+    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+  },
+  {
+    "id": "archaeology-game-experiments",
+    "slug": "archaeology-game-experiments",
+    "title": "Archaeology-related game experiments",
+    "summary": "",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false,
+    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+  },
+  {
+    "id": "cat-translator",
+    "slug": "cat-translator",
+    "title": "Cat Translator",
+    "summary": "",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false,
+    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+  },
+  {
+    "id": "chakra-os",
+    "slug": "chakra-os",
+    "title": "Chakra OS",
+    "summary": "",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false,
+    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+  },
+  {
+    "id": "interaction-study-001-pause",
+    "slug": "interaction-study-001-pause",
+    "title": "Interaction Study 001 — Pause",
+    "summary": "",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": true,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false
+  },
+  {
+    "id": "long-wrong-way-round",
+    "slug": "long-wrong-way-round",
+    "title": "Long Wrong Way Round",
+    "summary": "",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false,
+    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+  },
+  {
+    "id": "noir-watch",
+    "slug": "noir-watch",
+    "title": "NOIR Watch",
+    "summary": "A hardware and interface exploration involving the Amazfit GTR 2e.",
+    "category": "Creative Technology & Tools",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false,
+    "editorialNote": "Verify the implemented device workflows and native or firmware capabilities before publication."
+  },
+  {
+    "id": "rg35xx-cyberdeck",
+    "slug": "rg35xx-cyberdeck",
+    "title": "RG35XX Cyberdeck",
+    "summary": "An exploratory handheld computing project involving custom frontend concepts and portable interfaces.",
+    "category": "Creative Technology & Tools",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false
+  },
+  {
+    "id": "sin",
+    "slug": "sin",
+    "title": "SIN",
+    "summary": "",
+    "category": "Experimental R&D",
+    "tags": [],
+    "developmentStatus": "Concept",
+    "publicationStatus": "draft",
+    "archive": false,
+    "featured": false,
+    "displayOrder": 200,
+    "showInPortfolio": false,
+    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+  }
+]

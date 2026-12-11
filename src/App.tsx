@@ -1,3 +1,6 @@
+import { lazy, Suspense } from 'react';
+import projects from 'virtual:studio-projects';
+import { HomeLab, LabIndex, LabMissing, ProjectDetail, localEditor } from './Lab';
 import type { FormEvent, ChangeEvent } from 'react';
 import { useState, useEffect } from 'react';
 import { motion, useScroll, useTransform, AnimatePresence, useMotionValueEvent } from 'motion/react';
@@ -19,21 +22,6 @@ const SERVICES = [
   { title: "Creative Direction", description: "Concept development, visual direction, product strategy and execution planning.", icon: Compass },
 ];
 
-const LAB_PROJECTS = [
-  { name: "MayMagic", description: "AI fashion, styling and image transformation tool for changing clothing, materials, scenes and visual direction from uploaded photos.", status: "Prototype", img: "https://images.unsplash.com/photo-1550639525-c97d455acf70?w=800&q=80", alt: "MayMagic AI fashion transformation prototype" },
-  { name: "CineSpark", description: "Short-form AI video production system for generating rapid cinematic clips, social content and experimental film sequences.", status: "Internal Tool", img: "/images/cine.png", alt: "CineSpark AI video production system" },
-  { name: "Musicmaster", description: "Music video generation system that analyses lyrics, emotion, mood and structure to create beat-synced visual direction.", status: "Prototype", img: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80", alt: "Musicmaster AI beats and music video tool" },
-  { name: "Brandmaster", description: "Website and brand analysis tool that reviews design, UX, structure, messaging, SEO and visual quality.", status: "Prototype", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80", alt: "Brandmaster website analysis UX dashboard tool" },
-  { name: "Hoi An Companion", description: "Mobile-first local guide and companion app for Hoi An, combining curated places, maps, practical advice, culture, food, nightlife and traveller-friendly recommendations.", status: "Concept", img: "/images/hoi-an.png", alt: "Hoi An Companion mobile guide app concept" },
-  { name: "Liminal Lost Media Library", description: "Experimental archive of strange cultural fragments, lost broadcasts, fake media histories, analogue horror, liminal video and uncanny digital artefacts.", status: "Experiment", img: "/images/lim.png", alt: "Liminal Lost Media Library analogue horror archive concept" },
-  { name: "Vietnam Driving Simulator", description: "Stylised driving and traffic simulator exploring the chaos, rhythm and humour of Vietnamese roads, scooters, crossings, signage, weather and street life.", status: "Prototype", img: "/images/drive.png", alt: "Vietnam Driving Simulator prototype" },
-  { name: "Doors / Infinite Timelines", description: "First-person interactive world of endless white doors, each opening into a different alternate version of Earth, culture, memory or horror.", status: "Experiment", img: "https://images.unsplash.com/photo-1505069190533-da1c9af13346?w=800&q=80", alt: "Doors Infinite Timelines interactive world" },
-  { name: "Chaos Roguelike", description: "Retro-inspired tactical magic game built around spellbooks, creature summoning, arena progression and roguelike escalation.", status: "Prototype", img: "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80", alt: "Chaos Roguelike tactical magic game" },
-  { name: "Bánh Mì Master", description: "Fast, colourful food-cart game where players serve customers, upgrade ingredients and manage the chaos of a Vietnamese street-food rush.", status: "Concept", img: "/images/bahn.png", alt: "Banh Mi Master Vietnamese street-food cart game" },
-  { name: "Retro Game Lab", description: "C64 and ZX Spectrum-inspired game reinventions, arcade mechanics, physics prototypes and modernised nostalgic systems.", status: "Ongoing", img: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800&q=80", alt: "Retro Game Lab arcade mechanics" },
-  { name: "Star Noir Visual System", description: "Music, film and visual identity project combining AI video, electronic music, ritual aesthetics, neon noir and cinematic worldbuilding.", status: "Ongoing", img: "/images/star.png", alt: "Star Noir Visual System neon noir music identity" },
-];
-
 const PROCESS = [
   { step: "01", title: "Define the Idea", description: "We clarify the audience, goal, message and opportunity." },
   { step: "02", title: "Shape the Direction", description: "We create the strategy, structure, visuals and experience." },
@@ -50,7 +38,19 @@ const LOGOS = [
   { src: "/images/amd.png", alt: "AMD", text: "AMD", imgClass: "max-w-[115px] max-h-[30px]" }
 ];
 
+const heroVideo = Object.keys(import.meta.glob('/images/hero-video.mp4'))[0];
+const LabEditor = import.meta.env.DEV ? lazy(() => import('./LabEditor')) : null;
+
 export default function App() {
+  const route = window.location.pathname.replace(/\/+$/, '');
+  const slug = route.match(/^\/lab\/([^/]+)$/)?.[1];
+  const isLab = route === '/lab' || route.startsWith('/lab/');
+  const project = projects.find(entry => entry.slug === slug);
+  const isEditor = slug === 'editor' && localEditor && LabEditor;
+
+  useEffect(() => {
+    if (isLab) document.title = `${project?.title ?? (isEditor ? 'Edit catalogue' : route === '/lab' ? 'The Lab' : 'Project unavailable')} | Neon Shaman Studios`;
+  }, [isLab, isEditor, project, route]);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -71,7 +71,8 @@ export default function App() {
   const scrollToSection = (id: string) => {
     setIsMobileMenuOpen(false);
     const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
+    if (el) el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    else window.location.assign('/#' + id);
   };
 
   const handleContactSubmit = async (e: FormEvent) => {
@@ -118,13 +119,13 @@ export default function App() {
       
       {/* Navigation */}
       <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 bg-[#070707]/80 backdrop-blur-md border-b border-white/5">
-        <div className="flex items-center gap-2 cursor-pointer" onClick={scrollToTop}>
-          <img src="/logo.png" alt="Neon Shaman Studios logo" className="h-8 md:h-10 w-auto object-contain" onError={(e) => e.currentTarget.src = "/images/logo.png"} />
-        </div>
+        <a className="flex items-center gap-2" href="/">
+          <img src="/images/logo.png" alt="Neon Shaman Studios logo" className="h-8 md:h-10 w-auto object-contain" />
+        </a>
         
         <nav className="hidden md:flex items-center gap-8 text-xs font-medium tracking-wide text-gray-300 uppercase">
           <button onClick={() => scrollToSection('services')} className="hover:text-white transition-colors">Services</button>
-          <button onClick={() => scrollToSection('lab')} className="hover:text-white transition-colors">Lab</button>
+          <a href="/lab/" className="hover:text-white transition-colors">Lab</a>
           <button onClick={() => scrollToSection('about')} className="hover:text-white transition-colors">About</button>
         </nav>
 
@@ -146,7 +147,7 @@ export default function App() {
             className="fixed inset-0 z-40 bg-[#070707] pt-24 px-6 flex flex-col gap-6 text-xl font-display uppercase tracking-widest"
           >
             <button onClick={() => scrollToSection('services')} className="text-left py-4 border-b border-white/10">Services</button>
-            <button onClick={() => scrollToSection('lab')} className="text-left py-4 border-b border-white/10">Lab</button>
+            <a href="/lab/" className="text-left py-4 border-b border-white/10">Lab</a>
             <button onClick={() => scrollToSection('about')} className="text-left py-4 border-b border-white/10">About</button>
             <button onClick={() => { setIsMobileMenuOpen(false); setIsContactModalOpen(true); }} className="mt-8 bg-[#ff0055] text-white py-4 rounded-xl text-center shadow-[0_0_20px_rgba(255,0,85,0.4)]">
               Start a Project
@@ -156,18 +157,20 @@ export default function App() {
       </AnimatePresence>
 
       <main>
+      {isLab ? (isEditor && LabEditor ? <Suspense fallback={<p className="px-6 pt-28">Loading editor…</p>}><LabEditor slug={new URLSearchParams(window.location.search).get('project')} /></Suspense> : route === '/lab' ? <LabIndex /> : project ? <ProjectDetail project={project} /> : <LabMissing />) : <>
       {/* Hero Section */}
       <section className="relative min-h-[100svh] flex items-center justify-center overflow-hidden pt-24 pb-12">
         <motion.div style={{ y: heroY, opacity: heroOpacity }} className="absolute -top-10 left-0 right-0 h-[calc(100%+40px)] z-0">
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#070707]/70 to-[#070707] z-10" />
           <video 
+            poster="/images/hero-bg.jpg"
             autoPlay 
             loop 
             muted 
             playsInline
             className="w-full h-full object-cover object-[center_top]"
           >
-            <source src="/images/hero-video.mp4" type="video/mp4" />
+            {heroVideo && <source src={heroVideo} type="video/mp4" />}
           </video>
         </motion.div>
 
@@ -260,33 +263,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* Built In-House */}
-      <section id="lab" className="py-24 bg-[#0a0a0a] border-y border-white/5">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="mb-16">
-            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-wide mb-4">Built In-House</h2>
-            <p className="text-gray-400 text-base max-w-3xl leading-relaxed font-light">
-              We build our own tools, prototypes, games and creative systems in-house. These projects show how quickly an idea can move from concept to working product.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {LAB_PROJECTS.map((prod, idx) => (
-              <article key={idx} className="bg-[#0f0f0f] border border-white/5 rounded-3xl overflow-hidden shadow-lg">
-                <div className="w-full aspect-video bg-[#1a1a1a]">
-                  <img src={prod.img} alt={prod.alt} loading="lazy" className="w-full h-full object-cover" />
-                </div>
-                <div className="p-8">
-                  <div className="flex flex-col mb-4 gap-4">
-                    <span className="text-[10px] uppercase font-mono tracking-widest px-3 py-1.5 rounded-full bg-white/5 text-gray-300 border border-white/10 w-fit">{prod.status}</span>
-                    <h3 className="text-lg font-bold font-display text-white tracking-wide">{prod.name}</h3>
-                  </div>
-                  <p className="text-sm text-gray-400 leading-relaxed font-light">{prod.description}</p>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
+      <HomeLab />
 
       <div className="w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent max-w-5xl mx-auto" />
 
@@ -353,6 +330,7 @@ export default function App() {
         </div>
       </section>
       
+      </>}
       </main>
 
       {/* Footer */}

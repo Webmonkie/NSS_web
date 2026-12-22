@@ -1,11 +1,11 @@
-import { lazy, Suspense } from 'react';
+import { useRef, lazy, Suspense } from 'react';
 import projects from 'virtual:studio-projects';
 import { HomeLab, LabIndex, LabMissing, ProjectDetail, localEditor } from './Lab';
 import type { FormEvent, ChangeEvent } from 'react';
 import { useState, useEffect } from 'react';
-import { motion, useScroll, useTransform, AnimatePresence, useMotionValueEvent } from 'motion/react';
+import { motion, useScroll, useInView, AnimatePresence, useMotionValueEvent } from 'motion/react';
 import { 
-  ArrowRight, ArrowUp, X, Menu, Megaphone,
+  Pause, Play, ArrowRight, ArrowUp, X, Menu, Megaphone,
   MonitorSmartphone, Cpu, SwatchBook, Clapperboard, Gamepad2, Lightbulb,
   Terminal, Sparkles, Rocket, Compass, Layout
 } from 'lucide-react';
@@ -38,7 +38,48 @@ const LOGOS = [
   { src: "/images/amd.png", alt: "AMD", text: "AMD", imgClass: "max-w-[115px] max-h-[30px]" }
 ];
 
-const heroVideo = Object.keys(import.meta.glob('/images/hero-video.mp4'))[0];
+const previews = import.meta.glob('/public/lab-media/hero/*.webp');
+const rows = Array.from({ length: 4 }, (_, row) =>
+  projects.filter((_, index) => index % 4 === row)
+);
+
+function ProjectReel() {
+  const reel = useRef<HTMLDivElement>(null);
+  const visible = useInView(reel);
+  const [paused, setPaused] = useState(false);
+  return (
+    <>
+      <div ref={reel} aria-hidden="true" className="project-reel" data-paused={paused || !visible}>
+        <div className="reel-wall">
+          {rows.map((row, index) => (
+            <div className="reel-row" key={index}>
+              {[0, 1].map(copy => (
+                <div className="reel-strip" key={copy}>
+                  {row.map(({ slug, title, cover }) => {
+                    const preview = '/lab-media/hero/' + slug + '.webp';
+                    const src = previews['/public' + preview] ? preview :
+                      cover?.type === 'image' && cover.src.startsWith('/') ? cover.src : null;
+                    return (
+                      <div key={slug} className="reel-frame">
+                        <span>{title}</span>
+                        {src && <img src={src} alt="" decoding="async" onError={event => { event.currentTarget.hidden = true; }} />}
+                      </div>
+                    );
+                  })}
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+      <button type="button" aria-label={paused ? 'Play project animation' : 'Pause project animation'}
+        onClick={() => setPaused(!paused)}
+        className="absolute bottom-3 right-3 z-30 grid size-11 place-items-center rounded-full border border-white/25 bg-black/60 hover:border-neon-pink motion-reduce:hidden">
+        {paused ? <Play size={16} /> : <Pause size={16} />}
+      </button>
+    </>
+  );
+}
 const LabEditor = import.meta.env.DEV ? lazy(() => import('./LabEditor')) : null;
 
 export default function App() {
@@ -59,8 +100,6 @@ export default function App() {
   const [showScrollTop, setShowScrollTop] = useState(false);
 
   const { scrollYProgress } = useScroll();
-  const heroY = useTransform(scrollYProgress, [0, 1], ['0%', '40%']);
-  const heroOpacity = useTransform(scrollYProgress, [0, 0.3], [1, 0]);
 
   useMotionValueEvent(scrollYProgress, "change", (latest) => {
     setShowScrollTop(latest > 0.05);
@@ -160,29 +199,17 @@ export default function App() {
       {isLab ? (isEditor && LabEditor ? <Suspense fallback={<p className="px-6 pt-28">Loading editor…</p>}><LabEditor slug={new URLSearchParams(window.location.search).get('project')} /></Suspense> : route === '/lab' ? <LabIndex /> : project ? <ProjectDetail project={project} /> : <LabMissing />) : <>
       {/* Hero Section */}
       <section className="relative min-h-[100svh] flex items-center justify-center overflow-hidden pt-24 pb-12">
-        <motion.div style={{ y: heroY, opacity: heroOpacity }} className="absolute -top-10 left-0 right-0 h-[calc(100%+40px)] z-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#070707]/70 to-[#070707] z-10" />
-          <video 
-            poster="/images/hero-bg.jpg"
-            autoPlay 
-            loop 
-            muted 
-            playsInline
-            className="w-full h-full object-cover object-[center_top]"
-          >
-            {heroVideo && <source src={heroVideo} type="video/mp4" />}
-          </video>
-        </motion.div>
+        <ProjectReel />
 
         <div className="relative z-20 text-center px-4 max-w-5xl mx-auto flex flex-col items-center mt-8">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="flex flex-wrap justify-center gap-3 mb-8">
+          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:justify-center sm:gap-3 mb-8 max-sm:[&>span]:px-2 max-sm:[&>span]:text-[10px]">
             <span className="text-xs uppercase tracking-widest border border-white/20 bg-white/5 backdrop-blur-sm px-4 py-1.5 rounded-full text-gray-300">Branding</span>
             <span className="text-xs uppercase tracking-widest border border-white/20 bg-white/5 backdrop-blur-sm px-4 py-1.5 rounded-full text-gray-300">UI/UX</span>
             <span className="text-xs uppercase tracking-widest border border-white/20 bg-white/5 backdrop-blur-sm px-4 py-1.5 rounded-full text-gray-300">Web & Apps</span>
             <span className="text-xs uppercase tracking-widest border border-white/20 bg-white/5 backdrop-blur-sm px-4 py-1.5 rounded-full text-gray-300">Video & Content</span>
           </motion.div>
 
-          <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.1] mb-6 whitespace-pre-line drop-shadow-2xl">
+          <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="font-display text-[min(5.35vw,2.25rem)] md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.1] mb-6 whitespace-pre-line drop-shadow-2xl">
             A Full-Stack Creative Studio<br/>for Brands, Products &<br/><span className="text-[#ff0055] drop-shadow-[0_0_15px_rgba(255,0,85,0.5)]">Digital Experiences</span>
           </motion.h1>
           

@@ -11,18 +11,25 @@
       "Roguelike",
       "Procedural audio"
     ],
-    "developmentStatus": "Experimental",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": true,
     "displayOrder": 1,
-    "showInPortfolio": true
+    "showInPortfolio": true,
+    "overview": "I created Snakebreaker to explore how the familiar grid-based snake mechanic could support a deeper arcade survival experience. Rather than simply extending the snake, I made its body a configurable chain of weapons and defensive modules that can be lost through damage. Between escalating waves and boss encounters, players recover credits and adapt their build in a workshop, turning a straightforward movement mechanic into a series of tactical decisions.\n\nI rebuilt the original React and TypeScript prototype around a fixed 120 Hz simulation and custom WebGL 2 renderer. Seeded procedural environments combine music analysis, gameplay events and twelve visualiser patterns, while a native Web Audio synthesis engine creates and evolves banks of 216 cue variations. The FREQUENCIES selector lets players choose between ACID, NEURO and OUTRUN, changing the audiovisual identity independently of combat balance. I evaluated rendering alternatives using repeatable stress tests and developed dedicated environment and sound design tools to refine the experience.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/snakebreaker-cover.webp",
+      "alt": "Snakebreaker: Arcade Survival Coming Soon"
+    }
   },
   {
     "id": "arcanum-81",
     "slug": "arcanum-81",
     "title": "Arcanum 81",
-    "summary": "An occult tactical strategy game exploring turn-based magical combat on a grid.",
+    "summary": "An esoteric tactical roguelite where a Magus journeys through fractured realms using spellcraft, summoned manifestations and strategic combat. Seeded routes, unlockable characters and an extensive grimoire shape each run.",
     "experiment": "Explore how wizard characters, spell systems and tarot-inspired mechanics can shape procedural encounters.",
     "approach": "The design explores animated sprites, tactical maps, floating island environments and a dedicated combat interface.",
     "category": "Games & Interactive Experiences",
@@ -30,12 +37,31 @@
       "Turn-based tactics",
       "Procedural scenarios"
     ],
-    "developmentStatus": "Experimental",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 2,
-    "showInPortfolio": false
+    "showInPortfolio": true,
+    "overview": "I created Arcanum 81 as an esoteric tactical roguelite combining retro gaming, occult symbolism and strategic combat. Players choose a Magus and travel through fractured realms towards their Great Work, using spellcraft and summoned manifestations to shape each encounter.\n\nThe React and TypeScript alpha combines seeded routes, five-spell starting decks, boss rewards and unlockable Magi. I developed its direction through a lore bible, historical research, game-design documentation and a dedicated art pipeline, treating the grimoire and mythology as parts of the gameplay system.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/arcanum-81-cover.webp",
+      "alt": "Arcanum 81 title artwork"
+    },
+    "media": [
+      {
+        "type": "image",
+        "src": "/lab-media/arcanum-81-1.webp",
+        "alt": "Arcanum 81: Neon Shaman Title Screen"
+      },
+      {
+        "type": "image",
+        "src": "/lab-media/arcanum-81-2.webp",
+        "alt": "Arcanum 81 summon roster"
+      }
+    ]
   },
   {
     "id": "little-computer",
@@ -50,13 +76,20 @@
       "AI",
       "Pixel art"
     ],
-    "developmentStatus": "Experimental",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 3,
     "showInPortfolio": true,
-    "statusNote": "The project is at the research stage."
+    "statusNote": "The project is at the research stage.",
+    "overview": "I created Little Computer as an artificial-life experiment, taking inspiration from the quiet companionship of early home-computer simulations rather than the progression and reward structures of modern games. Set inside a warm, 16-bit pixel-art cutaway house, a procedurally generated inhabitant follows its own daily routine, managing physical needs and developing individual preferences, habits and emotional responses. I deliberately designed the experience around observation and occasional correspondence rather than control, using deterministic utility AI, a layered Canvas 2D renderer and locally synthesised sound to create a domestic world that can continue its simulated life between sessions.\n\nI then explored how small language models could give that simulated character a more expressive inner life without surrendering control of the world to AI. The prototype separates its authoritative behavioural engine from an optional cognition layer for thoughts, journals and correspondence, supporting browser-native inference through Transformers.js and WebLLM, with Qwen2.5-0.5B-Instruct as the default embedded model. I built in model caching, factual-output validation, deterministic fallbacks and a dedicated Brain Laboratory for evaluating responses, latency and inference behaviour. My aim was to investigate how authored behavioural systems and constrained generative language could create believable, persistent characters without continuous dependence on cloud AI.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/little-computer-cover.webp",
+      "alt": "Little Computer cover artwork"
+    }
   },
   {
     "id": "citybreaker",
@@ -69,37 +102,51 @@
       "Arcade",
       "Voxel environments"
     ],
-    "developmentStatus": "Experimental",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 4,
-    "showInPortfolio": true
+    "showInPortfolio": true,
+    "overview": "I conceived Citybreaker as an arcade destruction experiment that takes ball-and-paddle play into a voxel city. Rather than treating the playfield as a static arrangement of targets, I wanted to explore the possibilities of destructible urban environments and how their layouts might influence a familiar arcade loop.\n\nMy focus was on the relationship between spatial design and the feedback of destruction: how a player reads the environment, anticipates the ball’s path and understands the consequences of a hit. The prototype explores how a simple interaction model can be reinterpreted through a different setting and audiovisual direction.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/citybreaker-cover.webp",
+      "alt": "Citybreaker cover artwork"
+    }
   },
   {
     "id": "project-fusion",
     "slug": "project-fusion",
-    "title": "Project Fusion",
-    "summary": "A driving and procedural world-building project exploring vehicle handling and the experience of moving through generated environments.",
+    "title": "DRIVING Fusion",
+    "summary": "A driving experiment that turns music into procedural landscapes, traffic and encounters.",
     "approach": "Research includes arcade-realistic handling, drifting, alternate camera perspectives and audiovisual feedback.",
     "category": "Games & Interactive Experiences",
     "tags": [
       "Driving",
       "Procedural environments"
     ],
-    "developmentStatus": "Experimental",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": true,
     "displayOrder": 5,
-    "showInPortfolio": true
+    "showInPortfolio": true,
+    "overview": "I developed DRIVING FUSION to explore what happens when a soundtrack becomes the creative source of a driving game rather than simply its background music. Evolving an earlier AI Hallucination Racing prototype into a browser-based arcade experience, I combined a fixed-timestep vehicle simulation with procedural highways, drifting, traffic and music-reactive landscapes. The design centres on sustained high-speed flow, with the rhythm, energy and character of each track informing the atmosphere, visual palette and unfolding journey.\n\nI built the generation pipeline around Qwen2.5-0.5B-Instruct, running locally through Transformers.js with WebGPU inference and a WASM fallback. Audio analysis, MP3 metadata, distilled lyrics and album-art colours inform the model’s world concepts, which the engine interprets into validated procedural manifests. Using Three.js, Vite and Rapier3D, I developed the rendering, driving and collision systems alongside predictive musical analysis, caching and telemetry. Iterative playtesting exposed the challenge of balancing generative variety, visual fidelity and inference cost, shaping further work on streaming, scene composition and creative consistency.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/project-fusion-cover.webp",
+      "alt": "DRIVING Fusion cover artwork"
+    }
   },
   {
     "id": "lost-media",
     "slug": "lost-media",
-    "title": "Lost Media",
-    "summary": "An atmospheric first-person game and rendering study set in procedural liminal environments.",
-    "overview": "Lost Media FPS combines procedural liminal exploration with first-person combat. The rendering work explores how lighting, materials, reflections and framing affect the tension of the spaces.",
+    "title": "Lost Media FPS",
+    "summary": "An atmospheric first-person exploration experiment focused on liminal architecture, lighting and cinematic environmental detail.",
+    "overview": "I developed Lost Media FPS to explore the emotional qualities of liminal architecture through first-person interaction. Rather than prioritising combat, the experience uses unfamiliar spaces, lighting and sound to create curiosity and unease.\n\nThe recovered Corridor Archive FPS project uses React, Three.js and React Three Fiber to explore an interactive multiverse archive. Audio and media experiments include Tone.js and archive-media test scripts. I wanted to examine how apparently empty spaces become meaningful through the material encountered within them.",
     "approach": "Floor generation and combat run as separate systems. Weapon viewmodels are developed independently of collision, combat statistics and floor generation.",
     "category": "Games & Interactive Experiences",
     "tags": [
@@ -107,18 +154,19 @@
       "Procedural environments",
       "Rendering"
     ],
-    "developmentStatus": "In Development",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 6,
-    "showInPortfolio": false,
+    "showInPortfolio": true,
     "technologies": [
       "React",
       "Three.js",
       "React Three Fiber",
       "Vite"
-    ]
+    ],
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "project-1-up",
@@ -177,19 +225,25 @@
     "id": "pixel-forge",
     "slug": "pixel-forge",
     "title": "Pixel Forge",
-    "summary": "Independent creative technology tool catalogued in The Lab.",
+    "summary": "A local-first pixel-art workstation for converting images, recovering sprite grids, refining palettes and preparing game assets.",
     "category": "Creative Technology & Tools",
     "tags": [
       "Web",
       "Development"
     ],
-    "developmentStatus": "Concept",
-    "publicationStatus": "draft",
+    "developmentStatus": "Prototype",
+    "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 10,
     "showInPortfolio": true,
-    "editorialNote": "The portfolio contains an inventory entry with generic copy and default artwork. Project-specific evidence is pending."
+    "overview": "I developed Pixel Forge as an investigation into a more controlled way of preparing artwork for games, rather than relying on lossy resizing or cloud-generated images. The Sprite Studio design separates converting photographs and illustrations into native-resolution pixel art from recovering the underlying pixel grid of enlarged sprites. I specified the open-source Xprite pixelation engine, non-destructive source preparation and a comparison workspace, so artists could evaluate conversion methods, refine palettes and edit individual pixels before exporting assets at exact game-ready dimensions.\n\nThe technical direction was deliberately local-first: WebAssembly processing off the main thread, cancellation of outdated conversion jobs and locally persisted projects were chosen to preserve responsiveness and reproducibility without requiring an AI service. A second research phase, GENESIS, explored how optional local neural segmentation could extend the workflow, selecting a lightweight BiRefNet model for browser-based foreground isolation via Transformers.js and ONNX Runtime Web. I designed it to complement, rather than replace, deterministic pixel conversion, with manual mask refinement, silhouette cleanup and native-resolution outlines.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/pixel-forge-cover.webp",
+      "alt": "Pixel Forge cover artwork"
+    }
   },
   {
     "id": "prism",
@@ -238,7 +292,7 @@
     "slug": "am-i-ok",
     "title": "AM I OK?",
     "summary": "A local-first journal and daily check-in app with optional AI-assisted reflections.",
-    "overview": "AM I OK? is a progressive web app for personal reflection. Journal entries live in the browser, and local journaling remains available without the optional Gemini service.",
+    "overview": "I created AM I OK? as a private space for reflection, exploring how a digital journal could help people recognise patterns in their experiences without turning wellbeing into another performance metric. Daily check-ins and optional AI reflections complement the user's own writing.\n\nThe React and Vite progressive web app keeps journal entries in browser storage, with Vault backup and restore. An Express gateway supports optional Gemini reflections (the local source configures Gemini 3.8 Flash); the core journal works without that service. I wanted AI to extend the experience rather than become a prerequisite.",
     "experiment": "Explore a reflective journaling workflow centred on offline access and personal data ownership.",
     "category": "AI & Digital Products",
     "tags": [
@@ -257,82 +311,108 @@
     ],
     "cover": {
       "type": "image",
-      "src": "/lab-media/am-i-ok-app-icon.png",
-      "alt": "AM I OK? app icon",
-      "caption": "App icon"
-    }
+      "src": "/lab-media/am-i-ok-cover.webp",
+      "alt": "AM I OK? cover artwork"
+    },
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "astrologist",
     "slug": "astrologist",
     "title": "Astrologist",
-    "summary": "Independent AI and digital product exploration catalogued in The Lab.",
+    "summary": "A guided introduction to astrology through natal charts, daily rituals and a structured reference library.",
     "category": "AI & Digital Products",
     "tags": [
       "App",
       "AI"
     ],
-    "developmentStatus": "Concept",
-    "publicationStatus": "draft",
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 14,
     "showInPortfolio": true,
-    "editorialNote": "The portfolio contains an inventory entry with generic copy and default artwork. Project-specific evidence is pending."
+    "overview": "I designed Astrologist as a layered learning journey, moving from the language of astrology towards more advanced traditions and astronomical exploration. Natal charts, daily rituals and a structured library provide different ways to approach the subject.\n\nReported development uses astronomy-engine and @zodiacs/engine for charts, transits, lunar phases and alternative house systems. A deterministic interpretation framework separates calculated positions from symbolic meaning. I also proposed a location-aware Observatory and celestial compass to connect the experience with the physical sky.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/astrologist-cover.webp",
+      "alt": "Astrologist cover artwork"
+    }
   },
   {
     "id": "forge-and-radar",
     "slug": "forge-and-radar",
-    "title": "FORGE & RADAR",
-    "summary": "Independent AI and digital product exploration catalogued in The Lab.",
+    "title": "GET-A-JOB",
+    "summary": "RADAR finds job opportunities and FORGE compares each brief with your professional experience.",
     "category": "AI & Digital Products",
     "tags": [
       "App",
       "AI"
     ],
-    "developmentStatus": "Concept",
-    "publicationStatus": "draft",
+    "developmentStatus": "Experimental",
+    "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 15,
     "showInPortfolio": true,
-    "editorialNote": "The portfolio contains an inventory entry with generic copy and default artwork. Project-specific evidence is pending."
+    "overview": "I developed GET-A-JOB to make the process of finding relevant employment more focused. RADAR brings opportunity discovery into one workflow, while FORGE examines job descriptions against a structured account of professional experience.\n\nRADAR explores remote-job feeds and curated company watchlists, while FORGE focuses on understanding requirements and preparing grounded applications. The wider workflow connects to CHRONICLE, my career evidence system, reducing repetitive work without surrendering editorial judgement.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/forge-and-radar-cover.webp",
+      "alt": "GET-A-JOB cover artwork"
+    }
   },
   {
     "id": "poker-battle",
     "slug": "poker-battle",
     "title": "Poker Battle",
-    "summary": "An experimental tactical card game exploring how poker hands can resolve combat encounters.",
+    "summary": "A tactical card-battle experiment that transforms poker combinations into strategic combat abilities.",
     "experiment": "Explore how hand combinations, arena presentation and reactive effects can communicate the outcome of a tactical card exchange.",
     "category": "Games & Interactive Experiences",
     "tags": [
       "Card games",
       "Tactics"
     ],
-    "developmentStatus": "Experimental",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 16,
-    "showInPortfolio": false
+    "showInPortfolio": true,
+    "overview": "I created Poker Battle: The Thirteenth Hand to reinvent poker as a dark occult fantasy strategy game. Hidden cards and ritual wagers establish tension before players commit their formations to autonomous warband combat, turning a hand into a tactical confrontation.\n\nThe React and PixiJS prototype separates the table, deployment board, simulation and combat feedback. Seeded randomness, AI betting and deployment decisions, faction data and balance controls support my investigation into how players understand the consequences of a wager while retaining uncertainty.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/poker-battle-cover.webp",
+      "alt": "Poker Battle cover artwork"
+    }
   },
   {
     "id": "infinite-trumps",
     "slug": "infinite-trumps",
     "title": "Infinite Trumps",
-    "summary": "A comparative card game experiment built around cards generated for a chosen subject.",
+    "summary": "A generative card-game experiment that creates themed collectible decks from user-selected subjects.",
     "experiment": "Explore whether AI-assisted card generation can support comparative play across different subjects.",
     "category": "Games & Interactive Experiences",
     "tags": [
       "Card games",
       "Generative systems"
     ],
-    "developmentStatus": "Experimental",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 17,
-    "showInPortfolio": false
+    "showInPortfolio": true,
+    "overview": "I designed Infinite Trumps to explore collectible card games that adapt to user-selected subjects rather than relying on fixed decks. The idea connects competition with discovery, allowing a theme to become a playable collection of statistical comparisons.\n\nThe prototype separates generative deck creation from deterministic gameplay, specifying researched statistics and licensed Wikimedia imagery. Its React interface contains generation progress, battle, series and multiplayer views. My focus was to make generated decks coherent and playable while retaining factual provenance.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/infinite-trumps-cover.webp",
+      "alt": "Infinite Trumps cover artwork"
+    }
   },
   {
     "id": "star-noir-visual-system",
@@ -357,19 +437,26 @@
     "id": "layer-replay",
     "slug": "layer-replay",
     "title": "Layer//Replay",
-    "summary": "A creative production tool exploring how layered PSD artwork can be turned into animated video.",
+    "summary": "A local-first creative studio that transforms layered Photoshop artwork into music-synchronised making-of films through layer reconstruction, animation, audio analysis, title cards and video encoding.",
     "approach": "The design explores setting layers in motion on a timeline, synchronising them to audio and keeping the workflow usable offline.",
     "category": "Creative Technology & Tools",
     "tags": [
       "Motion design",
       "Creative tooling"
     ],
-    "developmentStatus": "Experimental",
+    "developmentStatus": "Prototype",
     "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 19,
-    "showInPortfolio": false
+    "showInPortfolio": true,
+    "overview": "I developed Layer//Replay to transform layered Photoshop artwork into cinematic making-of films. Rather than requiring artists to manually capture each step, the studio explores how an existing PSD or PSB can be reconstructed, animated and synchronised with music.\n\nThe documented v0.8 alpha processes layer compositing, Photoshop History Logs, beat detection and title cards locally. Worker parsing, IndexedDB, OPFS caching and WebCodecs with a MediaRecorder fallback support an offline editing and export workflow, with presentation presets and studio branding.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/layer-replay-cover.webp",
+      "alt": "Layer//Replay cover artwork"
+    }
   },
   {
     "id": "pixel-sprite-studio",
@@ -420,16 +507,17 @@
     ],
     "developmentStatus": "Prototype",
     "publicationStatus": "published",
-    "archive": true,
+    "archive": false,
     "featured": false,
     "displayOrder": 101,
     "showInPortfolio": true,
     "cover": {
       "type": "image",
-      "src": "https://images.unsplash.com/photo-1550639525-c97d455acf70?w=800&q=80",
-      "alt": "",
-      "caption": "Illustrative cover photography"
-    }
+      "src": "/lab-media/maymagic-cover.webp",
+      "alt": "MayMagic cover artwork"
+    },
+    "overview": "I conceived MayMagic as a fashion visualisation experiment inspired by Hoi An's tailoring culture. I wanted to make decisions about fabric, clothing and occasion more tangible through an immersive interface, with AI-assisted virtual styling as the broader ambition.\n\nThe recovered React prototype explores bilingual English and Vietnamese selection flows, animated transitions and deterministic outfit combinations. It provides a foundation for investigating how customers might explore materials and styles before connecting more sophisticated generated imagery.",
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "cinespark",
@@ -443,16 +531,18 @@
     ],
     "developmentStatus": "Experimental",
     "publicationStatus": "published",
-    "archive": true,
+    "archive": false,
     "featured": true,
     "displayOrder": 102,
     "showInPortfolio": true,
     "cover": {
       "type": "image",
-      "src": "/images/cine.png",
-      "alt": "CineSpark AI video production system"
+      "src": "/lab-media/cinespark-cover.webp",
+      "alt": "CineSpark cover artwork"
     },
-    "statusNote": "An internal creative production tool."
+    "statusNote": "An internal creative production tool.",
+    "overview": "I conceived CineSpark to shorten the distance between a cinematic idea and an audiovisual experiment. Its focus is short-form storytelling, where the atmosphere, visual premise and sequence of shots can matter more than a complex production pipeline.\n\nThe proposed workflow brings cinematic clips, experimental film sequences and social content into a focused creative process. My interest is in making generative production feel like directing, maintaining a consistent visual intention across individual outputs.",
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "musicmaster",
@@ -489,7 +579,7 @@
     ],
     "developmentStatus": "Prototype",
     "publicationStatus": "published",
-    "archive": true,
+    "archive": false,
     "featured": false,
     "displayOrder": 104,
     "showInPortfolio": true,
@@ -498,7 +588,9 @@
       "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
       "alt": "",
       "caption": "Illustrative cover photography"
-    }
+    },
+    "overview": "I conceived Brandmaster as a tool for examining how websites communicate the identity and purpose of a brand. It brings together user experience, visual design, structure and messaging, reflecting the multidisciplinary way I evaluate products.\n\nThe concept extends that review to discoverability and SEO, aiming to translate observations into practical improvements. I wanted to investigate how structured analysis could support a designer's judgement without reducing a brand to a single score.",
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "hoi-an-companion",
@@ -512,15 +604,17 @@
     ],
     "developmentStatus": "Concept",
     "publicationStatus": "published",
-    "archive": true,
+    "archive": false,
     "featured": false,
     "displayOrder": 105,
     "showInPortfolio": true,
     "cover": {
       "type": "image",
-      "src": "/images/hoi-an.png",
-      "alt": "Hoi An Companion mobile guide app concept"
-    }
+      "src": "/lab-media/hoi-an-companion-cover.webp",
+      "alt": "Hoi An Companion cover artwork"
+    },
+    "overview": "I designed Hoi An Companion around the experience of living and travelling in central Vietnam. Instead of another directory of attractions, I wanted to combine local culture, everyday information and discovery in a mobile interface that helps people explore with confidence.\n\nThe React prototype organises curated places through categories, detail views, saved favourites and practical survival information, alongside an Ask Hoi An experience. I explored how a guide could balance planning with spontaneous discovery while retaining the local context that makes a destination distinctive.",
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "hoi-an-flood",
@@ -534,10 +628,17 @@
     ],
     "developmentStatus": "Experimental",
     "publicationStatus": "published",
-    "archive": true,
+    "archive": false,
     "featured": false,
     "displayOrder": 106,
-    "showInPortfolio": true
+    "showInPortfolio": true,
+    "overview": "I developed Hoi An Flood in response to the difficulty of understanding local flood conditions as a visitor or resident. The challenge was to present changing environmental information in a clear bilingual mobile experience, distinguishing live conditions from demonstration data.\n\nThe source combines Leaflet mapping, location selection, Open-Meteo weather, RainViewer radar and a separate risk evaluation layer. Vietnamese disaster-monitoring integration state reflects my investigation into combining sources rather than presenting generated summaries as observations.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/hoi-an-flood-cover.webp",
+      "alt": "Hoi An Flood cover artwork"
+    }
   },
   {
     "id": "liminal-lost-media-library",
@@ -696,16 +797,25 @@
     "id": "cat-translator",
     "slug": "cat-translator",
     "title": "Cat Translator",
-    "summary": "",
-    "category": "Experimental R&D",
-    "tags": [],
+    "summary": "An experimental concept investigating how animal vocalisations might be represented and interpreted through interactive software.",
+    "category": "AI & Digital Products",
+    "tags": [
+      "Audio",
+      "Interaction design"
+    ],
     "developmentStatus": "Concept",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 200,
-    "showInPortfolio": false,
-    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+    "showInPortfolio": true,
+    "overview": "I conceived Cat Translator as a playful investigation into how humans interpret animal communication. The idea asks how an interface might help people notice the context and character of a cat's vocalisations rather than assigning every sound a literal human equivalent.\n\nThe concept provides an opportunity to explore audio interaction, pattern recognition and expressive feedback. My interest was in how AI might make the experience engaging while preserving the distinction between interpretation and scientifically validated translation.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/cat-translator-cover.webp",
+      "alt": "Cat Translator cover artwork"
+    }
   },
   {
     "id": "chakra-os",
@@ -739,17 +849,26 @@
   {
     "id": "long-wrong-way-round",
     "slug": "long-wrong-way-round",
-    "title": "Long Wrong Way Round",
-    "summary": "",
+    "title": "The Long Wrong Way Round",
+    "summary": "A creative journey project exploring unconventional travel routes and storytelling.",
     "category": "Experimental R&D",
-    "tags": [],
+    "tags": [
+      "Travel",
+      "Storytelling"
+    ],
     "developmentStatus": "Concept",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 200,
-    "showInPortfolio": false,
-    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+    "showInPortfolio": true,
+    "overview": "I conceived The Long Wrong Way Round as a creative travel project centred on taking unconventional routes. Rather than presenting travel purely through destinations, the idea is to discover stories in unexpected places, encounters and changes of direction.\n\nThe project connects visual storytelling with my experience of exploring unfamiliar cultures and landscapes. It provides a framework for investigating how personal perspective, imagery and the rhythm of a journey can form a narrative without losing the spontaneity of exploration.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/long-wrong-way-round-cover.webp",
+      "alt": "The Long Wrong Way Round cover artwork"
+    }
   },
   {
     "id": "noir-watch",
@@ -784,15 +903,120 @@
     "id": "sin",
     "slug": "sin",
     "title": "SIN",
-    "summary": "",
+    "summary": "An animated noir film concept exploring atmospheric visual storytelling.",
     "category": "Experimental R&D",
-    "tags": [],
+    "tags": [
+      "Animation",
+      "Noir"
+    ],
     "developmentStatus": "Concept",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "archive": false,
     "featured": false,
     "displayOrder": 200,
-    "showInPortfolio": false,
-    "editorialNote": "Candidate from the Phase 01 brief. Evidence pending."
+    "showInPortfolio": true,
+    "overview": "I created SIN as a supernatural noir narrative set in late-1980s America, combining crime fiction, dark humour, occult mythology and the visual language of manga. Noir explores a world of hidden institutions and ancient magic, with demonic companion Tella providing an absurd counterpoint to the mythology.\n\nI have developed the world through story outlines, chapter drafts, character mythology and visual direction, exploring how horror and humour can coexist within a consistent period setting. An animated noir interpretation is a further creative direction rather than a completed film.",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/sin-cover.webp",
+      "alt": "SIN cover artwork"
+    }
+  },
+  {
+    "id": "tetris-roguelike",
+    "slug": "tetris-roguelike",
+    "category": "Games & Interactive Experiences",
+    "featured": false,
+    "displayOrder": 201,
+    "title": "Tetris roguelike",
+    "summary": "A concept combining falling-block puzzles with roguelike progression.",
+    "overview": "I conceived this experiment to investigate how falling-block puzzles might evolve through roguelike progression. The central question was how to preserve the immediacy of arranging shapes under pressure while adding decisions that change subsequent challenges.\n\nI explored the relationship between a familiar core mechanic and a longer progression loop, where variations and upgrades could make each run distinct. The goal is to find additional strategic depth without sacrificing the clarity of the puzzle.",
+    "publicationStatus": "published",
+    "archive": false,
+    "showInPortfolio": true,
+    "tags": [
+      "Puzzle",
+      "Roguelike"
+    ],
+    "developmentStatus": "Concept",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/tetris-roguelike-cover.webp",
+      "alt": "Tetris roguelike cover artwork"
+    }
+  },
+  {
+    "id": "tron-lightcycles",
+    "slug": "tron-lightcycles",
+    "category": "Games & Interactive Experiences",
+    "featured": false,
+    "displayOrder": 202,
+    "title": "TRON Lightcycles",
+    "summary": "An arcade experiment centred on light-trail vehicle combat and spatial tactics.",
+    "overview": "I explored light-trail vehicle combat within the wider Snakebreaker research, focusing on movement as both opportunity and hazard. Each path changes the playable space, making anticipation, positioning and reading an opponent's trajectory central to the interaction.\n\nThe experiment investigates how minimalist arcade mechanics can generate tactical depth through spatial constraints and rapid decisions. It provides a different perspective on Snakebreaker's movement and collision systems, shifting the focus towards controlling space through trails.",
+    "publicationStatus": "published",
+    "archive": false,
+    "showInPortfolio": true,
+    "tags": [
+      "Arcade",
+      "Spatial tactics"
+    ],
+    "developmentStatus": "Prototype",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/tron-lightcycles-cover.webp",
+      "alt": "TRON Lightcycles cover artwork"
+    }
+  },
+  {
+    "id": "noir-synth",
+    "slug": "noir-synth",
+    "category": "Creative Technology & Tools",
+    "featured": false,
+    "displayOrder": 203,
+    "title": "Noir Synth",
+    "summary": "A synthesiser interface that brings the dark electronic aesthetic of Star Noir into sound design.",
+    "overview": "I explored Noir Synth as part of my wider Star Noir electronic music and creative technology practice. The creative question was how a dedicated synthesiser interface could reflect the dark electronic aesthetic of my music while making sound experimentation expressive and immediate.\n\nMy wider music-tool research includes the distinct Star Noir Suno Engine, which explores procedural darksynth song packages, chord maps, arrangements and instructional lyrics for Suno Custom Mode. Both projects investigate tools shaped around a creative identity, although their intended workflows are separate.",
+    "publicationStatus": "published",
+    "archive": false,
+    "showInPortfolio": true,
+    "tags": [
+      "Synthesis",
+      "Sound design"
+    ],
+    "developmentStatus": "Experimental",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/noir-synth-cover.webp",
+      "alt": "Noir Synth cover artwork"
+    }
+  },
+  {
+    "id": "project-frontline",
+    "slug": "project-frontline",
+    "category": "Games & Interactive Experiences",
+    "featured": false,
+    "displayOrder": 204,
+    "title": "Project Frontline",
+    "summary": "A turn-based browser strategy game where terrain, movement and attack range shape each decision.",
+    "overview": "I developed Project Frontline as a browser-based turn-based strategy experiment, exploring tactical decisions across units and terrain. The design focuses on making manoeuvre, attack range and available actions understandable so players can plan their moves rather than fight the interface.\n\nThe React prototype separates game engine, rendering, terrain and unit definitions. Pathfinding supports reachable tiles, attack positions and route previews, while contextual menus provide actions and unit construction. The architecture supports an investigation into tactical rules and clear visual feedback.",
+    "publicationStatus": "published",
+    "archive": false,
+    "showInPortfolio": true,
+    "tags": [
+      "Turn-based tactics",
+      "Strategy"
+    ],
+    "developmentStatus": "Prototype",
+    "lastUpdated": "2026-12-22",
+    "cover": {
+      "type": "image",
+      "src": "/lab-media/project-frontline-cover.webp",
+      "alt": "Project Frontline cover artwork"
+    }
   }
 ]

@@ -12,10 +12,9 @@ test('catalogue records and local media validate', () => {
 });
 
 test('public projection omits drafts and editorial notes while retaining archive and portfolio fields', () => {
-  const records = readCatalogue();
-  const sample = records.find(project => project.id === 'vietnam-driving-simulator')!;
+  const [sample] = readCatalogue();
   const projections = publishedProjects([
-    { ...sample, editorialNote: 'Private test note' },
+    { ...sample, publicationStatus: 'published', archive: true, editorialNote: 'Private test note' },
     { ...sample, id: 'private', slug: 'private', publicationStatus: 'draft' },
   ]);
   assert.equal(projections.length, 1);

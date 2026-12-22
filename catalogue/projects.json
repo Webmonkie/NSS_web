@@ -197,11 +197,11 @@
       "Game audio"
     ],
     "developmentStatus": "Experimental",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": false,
     "featured": false,
     "displayOrder": 8,
-    "showInPortfolio": true
+    "showInPortfolio": false
   },
   {
     "id": "project-phosphor",
@@ -278,11 +278,11 @@
       "Local tools"
     ],
     "developmentStatus": "In Development",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": false,
     "featured": true,
     "displayOrder": 12,
-    "showInPortfolio": true,
+    "showInPortfolio": false,
     "technologies": [
       "Vite"
     ]
@@ -422,7 +422,7 @@
     "category": "Experimental R&D",
     "tags": [],
     "developmentStatus": "Experimental",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": false,
     "featured": true,
     "displayOrder": 18,
@@ -470,7 +470,7 @@
       "Image processing"
     ],
     "developmentStatus": "Experimental",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": false,
     "featured": false,
     "displayOrder": 20,
@@ -555,11 +555,11 @@
       "Prototyping"
     ],
     "developmentStatus": "Prototype",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": true,
     "featured": false,
     "displayOrder": 103,
-    "showInPortfolio": true,
+    "showInPortfolio": false,
     "cover": {
       "type": "image",
       "src": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
@@ -651,11 +651,11 @@
       "Research"
     ],
     "developmentStatus": "Experimental",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": true,
     "featured": true,
     "displayOrder": 107,
-    "showInPortfolio": true,
+    "showInPortfolio": false,
     "cover": {
       "type": "image",
       "src": "/images/lim.png",
@@ -670,7 +670,7 @@
     "category": "Games & Interactive Experiences",
     "tags": [],
     "developmentStatus": "Prototype",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": true,
     "featured": true,
     "displayOrder": 108,
@@ -689,7 +689,7 @@
     "category": "Games & Interactive Experiences",
     "tags": [],
     "developmentStatus": "Experimental",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": true,
     "featured": false,
     "displayOrder": 109,
@@ -709,7 +709,7 @@
     "category": "Games & Interactive Experiences",
     "tags": [],
     "developmentStatus": "Prototype",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": true,
     "featured": false,
     "displayOrder": 110,
@@ -732,11 +732,11 @@
       "Interactive"
     ],
     "developmentStatus": "Concept",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": true,
     "featured": false,
     "displayOrder": 111,
-    "showInPortfolio": true,
+    "showInPortfolio": false,
     "cover": {
       "type": "image",
       "src": "/images/bahn.png",
@@ -751,7 +751,7 @@
     "category": "Experimental R&D",
     "tags": [],
     "developmentStatus": "Experimental",
-    "publicationStatus": "published",
+    "publicationStatus": "draft",
     "archive": true,
     "featured": false,
     "displayOrder": 112,

@@ -249,8 +249,8 @@ export default function App() {
       <section id="about" className="py-24 px-6 max-w-7xl mx-auto flex flex-col md:flex-row gap-16 md:gap-24 md:items-stretch items-center">
           <div className="w-full md:w-1/2 relative flex flex-col">
             <div className="absolute inset-0 bg-gradient-to-tr from-[#ff0055]/20 to-transparent blur-3xl -z-10 rounded-full" />
-            <div className="min-h-[400px] rounded-3xl overflow-hidden border border-white/10 shadow-2xl relative group flex-grow">
-              <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1000&q=80" alt="Neon Shaman Studios creative technology visual" loading="lazy" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <div className="min-h-[400px] rounded-3xl overflow-hidden border border-white/10 shadow-2xl relative flex-grow">
+              <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1000&q=80" alt="Neon Shaman Studios creative technology visual" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#070707] to-transparent opacity-80" />
               <div className="absolute bottom-6 left-6 right-6 p-6 rounded-2xl bg-white/5 backdrop-blur-md border border-white/10">
                 <p className="font-mono text-[10px] text-[#00f0ff] uppercase tracking-widest mb-2">Creative Direction</p>
@@ -278,7 +278,7 @@ export default function App() {
           {SERVICES.map((item, idx) => {
             const Icon = item.icon;
             return (
-              <motion.div key={idx} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.1 }} className="bg-[#111] border border-white/5 rounded-3xl p-8 hover:border-white/10 hover:bg-[#131313] transition-all relative overflow-hidden">
+              <motion.div key={idx} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.1 }} className="bg-[#111] border border-white/5 rounded-3xl p-8 relative overflow-hidden">
                 <div className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center mb-6">
                   <Icon className="w-6 h-6 text-[#ff0055]" />
                 </div>
@@ -301,7 +301,7 @@ export default function App() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {PROCESS.map((proc, idx) => (
-            <motion.div key={idx} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.1 }} className="relative bg-[#0d0d0d] border border-white/5 rounded-3xl p-6 overflow-hidden hover:border-[#ff0055]/30 transition-colors">
+            <motion.div key={idx} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * 0.1 }} className="relative bg-[#0d0d0d] border border-white/5 rounded-3xl p-6 overflow-hidden">
               <div className="absolute -top-6 -right-6 font-display text-7xl font-black text-white/[0.03] z-0 select-none">{proc.step}</div>
               <div className="relative z-10">
                 <span className="text-[#ff0055] font-mono text-xs tracking-widest font-bold mb-3 block">STEP {proc.step}</span>
@@ -419,7 +419,7 @@ export default function App() {
                     <label htmlFor="message" className="block text-xs font-medium text-gray-400 mb-1.5 uppercase tracking-wider">Project Details</label>
                     <textarea id="message" value={formData.message} onChange={handleInputChange} required rows={4} className="w-full bg-[#1a1a1a] border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-[#ff0055]/50 transition-all resize-none"></textarea>
                   </div>
-                  <button type="submit" disabled={isSubmitting} className="mt-4 bg-[#ff0055] hover:bg-[#ff0055]/80 disabled:opacity-50 text-white font-bold py-4 px-6 rounded-xl tracking-widest text-sm transition-all shadow-[0_0_15px_rgba(255,0,85,0.3)] w-full uppercase">
+                  <button type="submit" disabled={isSubmitting} className="mt-4 bg-[#ff0055] enabled:hover:bg-[#ff0055]/80 disabled:opacity-50 text-white font-bold py-4 px-6 rounded-xl tracking-widest text-sm transition-all shadow-[0_0_15px_rgba(255,0,85,0.3)] w-full uppercase">
                     {isSubmitting ? "Sending..." : "Send Transmission"}
                   </button>
                 </form>
